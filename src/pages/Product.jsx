@@ -13,7 +13,7 @@ export default function Product() {
 
   <link
     rel="canonical"
-    href="https://your-domain.vercel.app/product"
+    href="https://flowsync-ai-pi.vercel.app/product"
   />
 </Helmet>
       <section className="max-w-7xl mx-auto px-6 py-24">

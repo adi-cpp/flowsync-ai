@@ -45,7 +45,7 @@ export default function Pricing() {
 
   <link
     rel="canonical"
-    href="https://your-domain.vercel.app/pricing"
+    href="https://flowsync-ai-pi.vercel.app/pricing"
   />
 </Helmet>
 

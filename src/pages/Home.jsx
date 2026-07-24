@@ -31,7 +31,7 @@ export default function Home() {
 
   <meta property="og:image" content="/preview.png" />
 
-  <meta property="og:url" content="https://your-domain.vercel.app" />
+  <meta property="og:url" content="https://flowsync-ai-pi.vercel.app" />
 
   <meta property="og:site_name" content="FlowSync AI" />
 
@@ -46,7 +46,7 @@ export default function Home() {
 
   <link
     rel="canonical"
-    href="https://your-domain.vercel.app/"
+    href="https://flowsync-ai-pi.vercel.app"
   />
 </Helmet>
 
@@ -110,8 +110,8 @@ export default function Home() {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: "FlowSync AI",
-      url: "https://your-domain.vercel.app",
-      logo: "https://your-domain.vercel.app/logo.png",
+      url: "https://flowsync-ai-pi.vercel.app",
+      
       sameAs: [
         "https://linkedin.com",
         "https://twitter.com"

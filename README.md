@@ -4,7 +4,11 @@ A modern multi-page SaaS marketing website built with React and Vite.
 
 ## Live Demo
 
-Coming Soon (Vercel)
+https://flowsync-ai-pi.vercel.app
+
+## GitHub Repository
+
+https://github.com/adi-cpp/flowsync-ai
 
 ## Features
 
